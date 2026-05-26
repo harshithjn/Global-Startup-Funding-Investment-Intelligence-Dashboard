@@ -1,0 +1,7 @@
+# Large datasets
+Datasets.zip
+cleaned_data.zip
+
+# OS metadata
+.DS_Store
+**/ .DS_Store
